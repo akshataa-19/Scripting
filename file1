@@ -1,0 +1,6 @@
+echo "Hello"
+echo "World"
+echo "This is a test"
+echo Trying to practice echo commands
+echo "Goodbye"
+echo "End of script"
